@@ -6,7 +6,7 @@ Offensive security engineer since 2019. I started working as a web application p
 
 [My published GHSAs](https://github.com/Manyo9/Manyo9/blob/main/advisories.md)
 
-If you are going to mention me on reports, advisories, e-mails, or similar, please do so as "bl4ckw4t3r (@Manyo9)".
+If you are going to mention me on reports, advisories, e-mails, or similar, please do so as "bl4ckw4t3r".
 
 ## Contact & Verification
 
