@@ -1,4 +1,4 @@
-# Hi, I'm bl4ckw4t3r aka Manyo
+# Hi, I'm bl4ckw4t3r
 
 Offensive security engineer since 2019. I started working as a web application pentester, then as a security engineer. Currently on the **Red Team** at an e-commerce company since 2023.
 
