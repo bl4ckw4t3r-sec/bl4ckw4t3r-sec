@@ -15,7 +15,7 @@ If you are going to mention me on reports, advisories, e-mails, or similar, plea
 - **Twitter:** [bl4ckw4t3r_sec](https://x.com/bl4ckw4t3r_sec)
 - **GPG:** `37F3 F585 49D2 7B5E 162F  6BC2 BE39 0695 D12A CFB3`
 
-> The handles `bl4ckw4t3r` (like on HackerOne) and `Manyo9` (GitHub) are the same individual.
+> My old GitHub handle used to be `Manyo9`. Some of my reports credited me with that name.
 
 ---
 
